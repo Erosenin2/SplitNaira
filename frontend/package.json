@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && node initiate && next dev",
-    "build": "node init && node initiate && next build",
-    "start": "node init && node initiate && next start",
+    "dev": "node initiate && node initiate && next dev",
+    "build": "node initiate && node initiate && next build",
+    "start": "node initiate && node initiate && next start",
     "lint": "eslint . --max-warnings=0",
     "test": "vitest run",
     "check:i18n": "node scripts/check-i18n-keys.mjs",

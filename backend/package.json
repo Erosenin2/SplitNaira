@@ -4,9 +4,9 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
-    "dev": "node init && node initiate && tsx watch src/index.ts",
-    "build": "node init && node initiate && tsc -p tsconfig.build.json",
-    "start": "node init && node initiate && node dist/index.js",
+    "dev": "node initiate && node initiate && tsx watch src/index.ts",
+    "build": "node initiate && node initiate && tsc -p tsconfig.build.json",
+    "start": "node initiate && node initiate && node dist/index.js",
     "lint": "eslint .",
     "format": "prettier --write \"src/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\"",
